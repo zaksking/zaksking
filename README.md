@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello, my name is Azzam Habibillah. My friends call me "Habibi." I'm currently learning backend programming languages like JavaScript, Python, and PHP. I aspire to be a backend and mobile developer.
+Hello, my name is Azzam Habibillah. My friends call me "Habibi." I'm currently learning backend programming languages like JavaScript, Python, Typescript also rust. I aspire to be a backend developer and mobile developer.
 
 
 ## 🌐 Socials:
